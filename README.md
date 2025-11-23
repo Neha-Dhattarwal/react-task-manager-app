@@ -2,7 +2,7 @@
 
 A modern, production-ready task management application built with React, TypeScript, TailwindCSS, and Supabase. This application demonstrates best practices in frontend-backend integration, authentication, and scalable architecture.
 
-## 🚀 Features
+##  Features
 
 ### Authentication System
 - **Secure User Registration & Login** - JWT-based authentication using Supabase Auth
@@ -24,7 +24,7 @@ A modern, production-ready task management application built with React, TypeScr
 - **Error Handling** - Comprehensive error handling throughout the application
 - **Type Safety** - Full TypeScript implementation for type safety
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 ### Frontend
 - **React 18** - Modern React with hooks
@@ -41,7 +41,7 @@ A modern, production-ready task management application built with React, TypeScr
   - Row Level Security
   - Automatic API generation
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Node.js 18+ and npm
 - A Supabase account (free tier available)
@@ -87,7 +87,7 @@ npm run dev
 
 The application will be available at `http://localhost:5173`
 
-## 📱 Application Structure
+##  Application Structure
 
 ```
 src/
@@ -108,7 +108,7 @@ src/
 └── index.css         # Global styles
 ```
 
-## 🔒 Security Features
+##  Security Features
 
 ### Authentication
 - JWT-based authentication
@@ -128,7 +128,7 @@ src/
 - XSS protection through React's built-in escaping
 - SQL injection prevention through parameterized queries
 
-## 🎨 API Documentation
+##  API Documentation
 
 ### Authentication Endpoints
 
@@ -227,7 +227,7 @@ Body: {
 }
 ```
 
-## 📦 Available Scripts
+##  Available Scripts
 
 ```bash
 # Start development server
@@ -246,7 +246,7 @@ npm run typecheck
 npm run lint
 ```
 
-## 🚀 Building for Production
+##  Building for Production
 
 ```bash
 npm run build
@@ -254,7 +254,7 @@ npm run build
 
 This creates an optimized production build in the `dist/` directory.
 
-## 🌐 Deployment
+##  Deployment
 
 The application can be deployed to various platforms:
 
@@ -265,7 +265,7 @@ The application can be deployed to various platforms:
 
 All platforms support environment variables for Supabase configuration.
 
-## 📈 Scalability Considerations
+##  Scalability Considerations
 
 ### Frontend Scalability
 
@@ -292,7 +292,7 @@ All platforms support environment variables for Supabase configuration.
 - **API Rate Limiting** - Prevent abuse and ensure fair usage
 - **Monitoring & Logging** - Implement comprehensive observability
 
-## 🎯 Best Practices Implemented
+##  Best Practices Implemented
 
 1. **TypeScript** - Full type safety across the application
 2. **Component Composition** - Reusable, modular components
@@ -303,7 +303,7 @@ All platforms support environment variables for Supabase configuration.
 7. **Clean Code** - Readable, maintainable codebase
 8. **Git Workflow** - Proper version control practices
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Database Connection Issues
 - Verify `.env` file contains correct Supabase credentials
@@ -320,11 +320,11 @@ All platforms support environment variables for Supabase configuration.
 - Clear Vite cache: `rm -rf .vite`
 - Ensure Node.js version is 18+
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License.
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Please follow these steps:
 
